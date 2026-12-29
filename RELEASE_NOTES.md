@@ -1,5 +1,9 @@
 # TorBox Finder release notes
 
+## Version 1.4.2 - December 28, 2026
+- Release notes on the PC and the phone now show only the version you are running.
+- The Release Notes file next to the program now updates itself with each version.
+
 ## Version 1.4.1 - December 28, 2026
 - The release notes now link to the GitHub page that updates come from.
 

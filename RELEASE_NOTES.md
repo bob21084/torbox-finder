@@ -1,5 +1,8 @@
 # TorBox Finder release notes
 
+## Version 1.4.1 - December 28, 2026
+- The release notes now link to the GitHub page that updates come from.
+
 ## Version 1.4.0 - December 28, 2026
 - Updates now install by themselves. The program checks a few times a day and waits for any copy to finish first.
 - Settings has a Check for updates button, and a switch to turn automatic updates off.

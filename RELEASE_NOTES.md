@@ -1,5 +1,10 @@
 # TorBox Finder release notes
 
+## Version 1.5.0 - December 29, 2026
+- Search links are easier. Paste just a site's address in Settings, and the program finds the search box there, searches it, and opens the matching results to get their torrent links.
+- The Test button runs a real search and tells you what it found.
+- Clearer messages when a site does not let programs search it.
+
 ## Version 1.4.2 - December 28, 2026
 - Release notes on the PC and the phone now show only the version you are running.
 - The Release Notes file next to the program now updates itself with each version.

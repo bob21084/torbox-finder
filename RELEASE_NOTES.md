@@ -1,0 +1,29 @@
+# TorBox Finder release notes
+
+## Version 1.4.0 - December 28, 2026
+- Updates now install by themselves. The program checks a few times a day and waits for any copy to finish first.
+- Settings has a Check for updates button, and a switch to turn automatic updates off.
+
+## Version 1.3.1 - December 28, 2026
+- Better search results. Misspelled words, years and long titles are handled better.
+- Junk entries with giant titles are left out.
+- A window left open during an update refreshes itself.
+
+## Version 1.3.0 - December 28, 2026
+- Release notes are now in the program, at the bottom of Settings.
+
+## Version 1.2.0 - December 28, 2026
+- You can open Settings from your phone, through the phone link.
+- You can add, test and remove search links from your phone. The PC uses them right away.
+- Turning the phone link on or off, changing it, and quitting the program can still only be done on the PC.
+- Opening a newer version now closes the older one by itself and keeps your settings.
+
+## Version 1.1.0 - December 28, 2026
+- Free phone link that never changes, using your own ngrok account.
+
+## Version 1.0.0 - December 28, 2026
+- First version.
+- Smart search bar that understands plain words and small spelling mistakes.
+- Searches the Internet Archive and official Linux downloads, plus any search links you add.
+- Sends what you pick to TorBox, then copies it to its own folder in OpenDrive.
+- Phone link for searching and sending from anywhere.

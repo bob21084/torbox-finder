@@ -1,5 +1,9 @@
 # TorBox Finder release notes
 
+## Version 1.6.0 - December 29, 2026
+- New Send a file button on the Search page, on the PC and the phone. Pick an NZB or torrent file, and it goes to TorBox and then to your OpenDrive folder.
+- On the PC you can also drop files onto the window.
+
 ## Version 1.5.0 - December 29, 2026
 - Search links are easier. Paste just a site's address in Settings, and the program finds the search box there, searches it, and opens the matching results to get their torrent links.
 - The Test button runs a real search and tells you what it found.
